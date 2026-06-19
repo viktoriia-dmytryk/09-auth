@@ -47,8 +47,10 @@ export default function RootLayout({
           <AuthProvider>
             <Header />
             <main>
-              {children}
-              {modal}
+              <div className='wrappers'>
+                {children}
+                {modal}
+              </div>
             </main>
             <Footer />
           </AuthProvider>
