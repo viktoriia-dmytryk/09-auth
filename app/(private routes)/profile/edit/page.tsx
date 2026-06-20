@@ -21,7 +21,7 @@ export default function EditProfilePage() {
     });
   }, []);
 
-  const handleSubmit = async (e: React.SubmitEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const updatedUser = await updateMe({ username });
     setUser(updatedUser);
